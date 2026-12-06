@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html>
+<<meta name="viewport" content="width=device-width, initial-scale=1.0">>
+    <title>YOUR AIM AAKIB</title>
+    <link rel="stylesheet" href="STYLE.CSS">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"></head>
+
+<body>
+<header>
+    <img src="images/logo.png" alt="YOUR AIM AAKIB Logo" class="logo">
+    <p>Your Aim, Our Support</p>
+</header>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+   
+<section id="home" class="hero">
+    <h1>Welcome to YOUR AIM AAKIB</h1>
+
+    <p>
+        We provide Web Development, Digital Services
+        and Business Support to help you grow.
+    </p>
+
+    <a href="#services" class="hero-btn">
+        Get Started
+    </a>
+</section>
+    <h1>YOUR AIM AAKIB</h1>
+
+    <h2>Build Your Future With Us</h2>
+
+    <p>Discover quality products and professional services.</p>
+
+    <button>Explore Now</button>
+
+</section>
+
+
+    <section id="about">
+        <img src="images/BUSINESS.PNG" alt="Our Business" width="300">
+        <h2>About Us</h2>
+        <p>We are here to help your business grow.</p>
+    </section>
+
+    
+<section id="services">
+
+    <h2>Our Services</h2>
+
+    <div class="services-container">
+
+        <div class="service-card">
+            <h3>Web Development</h3>
+            <p>We create professional websites.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Digital Services</h3>
+            <p>We provide online digital services.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Business Support</h3>
+            <p>We help businesses grow.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+   
+<a href="https://wa.me/917080501943
+" class="whatsapp-btn">WhatsApp Us</a>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>For any business enquiry, contact us.</p>
+
+    <form>
+        <input type="text" placeholder="Your Name" required>
+
+        <input type="email" placeholder="Your Email" required>
+
+        <textarea placeholder="Your Message" required></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+
+    <a href="https://wa.me/917080501943">
+        Chat on WhatsApp
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 YOUR AIM AAKIB. All Rights Reserved.</p>
+</footer>
+
+<script>
+document.querySelector("#contact form").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const name = document.querySelector('#contact input[type="text"]').value;
+    const email = document.querySelector('#contact input[type="email"]').value;
+    const message = document.querySelector("#contact textarea").value;
+
+    const text = "Name: " + name + "\nEmail: " + email + "\nMessage: " + message;
+
+    const url = "https://wa.me/917080501943?text=" + encodeURIComponent(text);
+
+    window.open(url, "_blank");
+});
+</script>
+
+</body>
+</html>
